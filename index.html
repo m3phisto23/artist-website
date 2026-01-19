@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Euro Flag Guess</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game">
+      <header class="game__header">
+        <p class="game__eyebrow">Europe Edition</p>
+        <h1>Flag → Country → Capital → Currency</h1>
+        <p class="game__subtitle">
+          Identify the country from its flag, then its capital city and currency.
+        </p>
+      </header>
+
+      <section class="card" aria-live="polite">
+        <div class="card__flag" id="flag" aria-hidden="true">🇫🇷</div>
+        <div class="card__prompt" id="prompt">Which country does this flag belong to?</div>
+
+        <form class="card__form" id="guess-form">
+          <label class="sr-only" for="guess-input">Your answer</label>
+          <input
+            id="guess-input"
+            type="text"
+            autocomplete="off"
+            placeholder="Type your answer"
+            required
+          />
+          <button type="submit">Submit</button>
+        </form>
+
+        <p class="card__feedback" id="feedback"></p>
+      </section>
+
+      <section class="card card--summary" id="summary" hidden>
+        <h2>Great job!</h2>
+        <p id="summary-text"></p>
+        <button id="play-again">Play another country</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
